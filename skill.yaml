@@ -1,0 +1,5 @@
+name: "aizuchi_voice_conversation"
+title: "相づち音声会話"
+description: "キャラクターの声で会話する画面で、本回答までの空白を受け止め・思考・待機の相づちで自然につなぐ仕組みを作り、実会話の違和感から文言・分類・タイミングを直していくときに使う。"
+category: "Work and knowledge"
+include_in_prompt: false
