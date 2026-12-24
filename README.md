@@ -1,4 +1,6 @@
-# 相づち音声会話スキル
+# 相づち音声会話スキル / Aizuchi Voice Conversation Skill
+
+> **English summary:** A Muse skill for natural voice conversation with a character. It fills the gap between the user finishing speaking and the main answer audio starting, by playing staged backchannels (aizuchi): acknowledgement → thinking → waiting 1 → waiting 2 → waiting 3, with relative timing (2s / 3s / 2s / 2s gaps measured from the end of the previous segment). Utterances are classified on four axes (speech function, emotion, expected wait, stance certainty). Heavy topics get acknowledgement only; greetings and thanks get no thinking/waiting stages; praise gets shy/grateful replies only. Playback runs as one session with one queue, so waiting phrases are never cut mid-word and the screen does not flash white when the answer loads. Body motion is reserved for the end of the conversation. The reference implementation uses 441 pre-generated phrases plus 5 greetings (160 acknowledgements, 60 neutral waiting, 160 positive waiting, and others). Voice files and character assets are not included; bring your own TTS and character. MIT License. The full documentation below is in Japanese.
 
 キャラクターの声で会話するとき、利用者が話し終えてから本回答の音声が流れるまでの空白を、相づち・思考・待機の段階再生で自然につなぐためのスキルです。実際のキャラクター会話画面で運用し、実会話の違和感から直してきた仕組みを、他のキャラクターにも適用できる形に汎用化したものです。
 
